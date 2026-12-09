@@ -1,0 +1,299 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(153, 190, 32, 0.18), transparent 35%),
+    radial-gradient(ellipse at 85% 70%, rgba(46, 91, 58, 0.22), transparent 35%),
+    linear-gradient(135deg, #111510, #202820 55%, #101410);
+  color: #f5f5f5;
+}
+
+/* MAIN APP */
+
+.app {
+  max-width: 1000px;
+  margin: auto;
+  background: linear-gradient(145deg, #202a20, #111811);
+  color: #f5f5f5;
+  min-height: 100vh;
+  box-shadow: 0 0 50px rgba(0,0,0,0.4);
+}
+
+/* HEADER */
+
+header {
+  background: #141b14;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-bottom: 1px solid #46543a;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 6px;
+  font-size: 32px;
+  font-weight: 900;
+}
+
+header p {
+  margin-bottom: 0;
+  letter-spacing: 4px;
+  font-size: 11px;
+  color: #b5c49d;
+}
+
+/* MAIN CONTENT */
+
+main {
+  padding: 25px;
+}
+
+/* INTRO */
+
+.intro {
+  text-align: center;
+  padding: 35px 5px;
+}
+
+.intro span {
+  color: #a6cf32;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.intro h2 {
+  color: white;
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.intro p {
+  color: #b8c2b3;
+  font-size: 14px;
+}
+
+/* PRODUCT */
+
+.product {
+  background: linear-gradient(145deg, #303b30, #1b241c);
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  color: white;
+  border: 1px solid #485341;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.shoe {
+  position: relative;
+  width: 100%;
+}
+
+.shoe img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 10px;
+  transition: opacity 0.3s;
+}
+
+#shoeName {
+  position: absolute;
+  top: 58%;
+  left: 52%;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  color: #222;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow: 0 1px 2px rgba(255,255,255,0.7);
+  opacity: 0.9;
+}
+
+.product h3 {
+  margin-top: 25px;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.product p {
+  color: #b6c1b1;
+  font-size: 14px;
+}
+
+.product h2 {
+  color: #a6cf32;
+  font-size: 27px;
+}
+
+/* CUSTOM SECTION */
+
+.custom {
+  padding: 35px 5px;
+  color: white;
+}
+
+.custom h2 {
+  font-size: 24px;
+}
+
+.custom p {
+  color: #b6c1b1;
+  font-size: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-top: 25px;
+  color: #e5ebdf;
+  font-size: 14px;
+}
+
+/* COLOUR BUTTONS */
+
+.colors {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 12px 0 25px;
+}
+
+.colors button {
+  padding: 12px 20px;
+  border: 1px solid #68775b;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #303b30;
+  color: white;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.colors button:hover {
+  background: #a6cf32;
+  color: #111;
+  border-color: #a6cf32;
+  transform: translateY(-2px);
+}
+
+/* NAME INPUT */
+
+#customerName {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0 20px;
+  border: 1px solid #59664f;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #303a30;
+  color: white;
+  outline: none;
+}
+
+#customerName:focus {
+  border-color: #a6cf32;
+  box-shadow: 0 0 0 2px rgba(166,207,50,0.15);
+}
+
+#customerName::placeholder {
+  color: #aab3a5;
+}
+
+/* SAVE BUTTON */
+
+.save {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  background: #a6cf32;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save:hover {
+  background: #c0ed45;
+  transform: translateY(-2px);
+}
+
+/* ORDER BUTTON */
+
+.order-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 12px;
+  background: #f5f5f5;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background: #a6cf32;
+  color: #111;
+  transform: translateY(-2px);
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  background: #090d09;
+  color: #aeb9a8;
+  border-top: 1px solid #394633;
+  padding: 22px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  main {
+    padding: 15px;
+  }
+
+  .intro h2 {
+    font-size: 25px;
+  }
+
+  .product {
+    padding: 18px;
+  }
+
+  .custom {
+    padding: 25px 5px;
+  }
+
+  .colors button {
+    flex: 1;
+  }
+
+  #shoeName {
+    font-size: 9px;
+  }
+
+}
