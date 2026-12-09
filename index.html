@@ -5,87 +5,282 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YONEX CUSTOM STUDIO</title>
+  <title>YONEX | Custom Studio</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<div class="app">
+  <div class="app">
 
-  <header>
-    <h1>YONEX</h1>
-    <p>CUSTOM STUDIO</p>
-  </header>
+    <nav class="navbar">
+      <a href="#" class="logo">
+        YONEX <span>CUSTOM STUDIO</span>
+      </a>
+      <a href="#customizer" class="nav-link">CUSTOMIZE YOURS ↗</a>
+    </nav>
 
-  <main>
+    <main>
 
-    <section class="intro">
-      <span>YOUR STYLE, YOUR GAME</span>
-      <h2>Design Your Own Shoes.</h2>
-      <p>Customize your Yonex Power Cushion 65 Z4.</p>
-    </section>
+      <!-- HERO SECTION -->
+      <section class="hero">
 
-    <section class="product">
+        <div class="hero-content">
+          <span class="eyebrow">THE ART OF PERSONAL PERFORMANCE</span>
 
-      <div class="shoe">
-        <img
-          src="https://i.ibb.co/yncfSTpr/Yonex-White.png"
-          alt="Yonex Power Cushion 65 Z4"
-        >
-        <span id="shoeName">YOUR NAME</span>
-      </div>
+          <h1>
+            YOUR GAME.<br>
+            <span>YOUR SIGNATURE.</span>
+          </h1>
 
-      <h3>POWER CUSHION 65 Z4</h3>
-      <p>Badminton Shoes</p>
-      <h2>RM 489.00</h2>
+          <p>
+            Make every step personal. Create your own look
+            with the Yonex Power Cushion 65 Z4.
+          </p>
 
-    </section>
+          <a href="#customizer" class="hero-button">
+            CREATE YOUR DESIGN <span>→</span>
+          </a>
 
-    <section class="custom">
+          <div class="hero-note">
+            <span>01</span> PERSONAL STYLE
+            <span class="gold-dot">•</span>
+            PERFORMANCE INSPIRED
+          </div>
+        </div>
 
-      <h2>Customize Your Shoes</h2>
-      <p>Choose your favourite design.</p>
+        <div class="hero-visual">
+          <div class="hero-circle"></div>
+          <div class="hero-image-label">POWER CUSHION<br>65 Z4</div>
+          <img
+            src="https://i.ibb.co/yncfSTpr/Yonex-White.png"
+            alt="Yonex Power Cushion 65 Z4"
+          >
+          <div class="hero-number">65 Z4</div>
+        </div>
 
-      <label>Select Shoe Colour</label>
+      </section>
 
-      <div class="colors">
-        <button onclick="changeColor('White')">White</button>
-        <button onclick="changeColor('Black')">Black</button>
-        <button onclick="changeColor('Blue')">Blue</button>
-        <button onclick="changeColor('Red')">Red</button>
-      </div>
+      <!-- PRODUCT SECTION -->
+      <section class="product-section">
 
-      <label>Personalize Your Shoes</label>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE COLLECTION</span>
+            <h2>Made to Move.</h2>
+          </div>
+          <span class="collection-number">01 / 01</span>
+        </div>
 
-      <input
-        type="text"
-        id="customerName"
-        placeholder="Enter your name"
-        maxlength="14"
-        oninput="previewShoeName()"
-      >
+        <div class="product-card">
 
-      <button class="save" onclick="saveDesign()">
-        SAVE MY DESIGN
-      </button>
+          <div class="shoe-stage">
 
-      <button class="order-btn" onclick="orderNow()">
-        ORDER NOW →
-      </button>
+            <div class="stage-label">YOUR CUSTOM DESIGN</div>
 
-    </section>
+            <div class="shoe">
+              <img
+                id="shoeImage"
+                src="https://i.ibb.co/yncfSTpr/Yonex-White.png"
+                alt="Yonex Power Cushion 65 Z4"
+              >
+              <span id="shoeName">YOUR NAME</span>
+            </div>
 
-  </main>
+            <div class="stage-bottom">
+              <span>POWER CUSHION SERIES</span>
+              <span>65 Z4</span>
+            </div>
 
-  <footer>
-    YONEX CUSTOM STUDIO © 2026
-  </footer>
+          </div>
 
-</div>
+          <div class="product-info">
+            <span class="eyebrow">YONEX PERFORMANCE SERIES</span>
+            <h3>POWER CUSHION 65 Z4</h3>
+            <p class="product-description">
+              Badminton Shoes · Custom Edition
+            </p>
 
-<script src="script.js"></script>
+            <div class="price">
+              RM 489.00
+              <span>DEMO PRICE</span>
+            </div>
+
+            <div class="product-divider"></div>
+
+            <div class="product-detail">
+              <span>Collection</span>
+              <strong>Performance</strong>
+            </div>
+
+            <div class="product-detail">
+              <span>Custom options</span>
+              <strong>4 Colours</strong>
+            </div>
+
+            <div class="product-detail">
+              <span>Personalization</span>
+              <strong>Name Preview</strong>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CUSTOMIZER -->
+      <section class="customizer" id="customizer">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">MAKE IT YOURS</span>
+            <h2>The Custom Studio.</h2>
+          </div>
+          <span class="collection-number">02 / 02</span>
+        </div>
+
+        <div class="custom-grid">
+
+          <div class="custom-panel">
+
+            <div class="step-heading">
+              <span>01</span>
+              <div>
+                <h3>Choose Your Colour</h3>
+                <p>Select your signature colour.</p>
+              </div>
+            </div>
+
+            <div class="color-options">
+
+              <button class="color-option active"
+                data-color="White"
+                onclick="changeColor('White')">
+                <span class="swatch swatch-white"></span>
+                <span>White</span>
+              </button>
+
+              <button class="color-option"
+                data-color="Black"
+                onclick="changeColor('Black')">
+                <span class="swatch swatch-black"></span>
+                <span>Black</span>
+              </button>
+
+              <button class="color-option"
+                data-color="Blue"
+                onclick="changeColor('Blue')">
+                <span class="swatch swatch-blue"></span>
+                <span>Blue</span>
+              </button>
+
+              <button class="color-option"
+                data-color="Red"
+                onclick="changeColor('Red')">
+                <span class="swatch swatch-red"></span>
+                <span>Red</span>
+              </button>
+
+            </div>
+
+            <div class="custom-divider"></div>
+
+            <div class="step-heading">
+              <span>02</span>
+              <div>
+                <h3>Add Your Signature</h3>
+                <p>Put your name on your design.</p>
+              </div>
+            </div>
+
+            <label for="customerName">YOUR NAME</label>
+
+            <input
+              type="text"
+              id="customerName"
+              placeholder="Enter your name"
+              maxlength="14"
+              oninput="previewShoeName()"
+            >
+
+            <p class="input-hint">Maximum 14 characters.</p>
+
+            <button class="save-button" onclick="saveDesign()">
+              SAVE MY DESIGN <span>↗</span>
+            </button>
+
+          </div>
+
+          <!-- ORDER SUMMARY -->
+          <aside class="summary-panel">
+
+            <span class="eyebrow">YOUR SELECTION</span>
+            <h3>Order Summary</h3>
+
+            <div class="summary-product">
+              <img
+                src="https://i.ibb.co/yncfSTpr/Yonex-White.png"
+                id="summaryImage"
+                alt="Selected shoe"
+              >
+
+              <div>
+                <strong>POWER CUSHION 65 Z4</strong>
+                <span>Custom Badminton Shoes</span>
+              </div>
+            </div>
+
+            <div class="summary-line">
+              <span>Selected colour</span>
+              <strong id="summaryColor">White</strong>
+            </div>
+
+            <div class="summary-line">
+              <span>Name on shoe</span>
+              <strong id="summaryName">YOUR NAME</strong>
+            </div>
+
+            <div class="summary-line">
+              <span>Quantity</span>
+              <strong>1 Pair</strong>
+            </div>
+
+            <div class="summary-total">
+              <span>Total price</span>
+              <strong>RM 489.00</strong>
+            </div>
+
+            <button class="order-button" onclick="orderNow()">
+              CONFIRM YOUR ORDER <span>→</span>
+            </button>
+
+            <p class="summary-note">
+              This is a website prototype. No actual payment is processed.
+            </p>
+
+          </aside>
+
+        </div>
+
+      </section>
+
+      <!-- FOOTER -->
+      <footer>
+        <div class="footer-logo">YONEX</div>
+        <p>YOUR GAME. YOUR SIGNATURE.</p>
+        <span>YONEX CUSTOM STUDIO © 2026</span>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
+
 
