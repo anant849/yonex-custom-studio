@@ -8,55 +8,103 @@ const shoeImages = {
 
 let selectedColor = "White";
 
+const shoeImage = document.getElementById("shoeImage");
+const summaryImage = document.getElementById("summaryImage");
+const shoeName = document.getElementById("shoeName");
+const customerName = document.getElementById("customerName");
+
 function changeColor(color) {
-  const shoe = document.querySelector(".shoe img");
 
   if (!shoeImages[color]) return;
 
-  shoe.style.opacity = "0";
+  selectedColor = color;
+
+  // Smooth image transition
+  shoeImage.style.opacity = "0";
+  summaryImage.style.opacity = "0";
 
   setTimeout(() => {
-    shoe.src = shoeImages[color];
-    shoe.style.opacity = "1";
-  }, 150);
+    shoeImage.src = shoeImages[color];
+    summaryImage.src = shoeImages[color];
 
-  selectedColor = color;
+    shoeImage.style.opacity = "1";
+    summaryImage.style.opacity = "1";
+  }, 180);
+
+  // Update selected colour
+  document.getElementById("summaryColor").textContent = color;
+
+  // Update active colour button
+  document.querySelectorAll(".color-option").forEach(button => {
+    button.classList.toggle(
+      "active",
+      button.dataset.color === color
+    );
+  });
+
 }
 
 function previewShoeName() {
-  const name = document.getElementById("customerName").value;
 
-  document.getElementById("shoeName").textContent =
-    name.trim() || "YOUR NAME";
+  const name = customerName.value.trim();
+
+  const displayName = name || "YOUR NAME";
+
+  // Live shoe preview
+  shoeName.textContent = displayName;
+
+  // Live order summary
+  document.getElementById("summaryName").textContent =
+    displayName;
+
 }
 
 function saveDesign() {
-  const name = document.getElementById("customerName").value.trim();
+
+  const name = customerName.value.trim();
+
+  const displayName = name || "No Name";
 
   alert(
-    "YOUR DESIGN IS SAVED!\n\n" +
+    "YOUR DESIGN HAS BEEN SAVED!\n\n" +
     "Model: Power Cushion 65 Z4\n" +
     "Colour: " + selectedColor + "\n" +
-    "Name: " + (name || "No Name") + "\n" +
-    "Price: RM 489.00"
+    "Name: " + displayName + "\n" +
+    "Price: RM 489.00\n\n" +
+    "Thank you for designing with YONEX!"
   );
+
 }
 
 function orderNow() {
-  const name = document.getElementById("customerName").value.trim();
+
+  const name = customerName.value.trim();
+
+  const displayName = name || "No Name";
 
   const confirmation = confirm(
-    "CONFIRM YOUR ORDER?\n\n" +
+    "REVIEW YOUR CUSTOM ORDER\n\n" +
     "Product: Yonex Power Cushion 65 Z4\n" +
     "Colour: " + selectedColor + "\n" +
-    "Name on Shoe: " + (name || "No Name") + "\n" +
-    "Price: RM 489.00"
+    "Name on Shoe: " + displayName + "\n" +
+    "Quantity: 1 Pair\n" +
+    "Total: RM 489.00\n\n" +
+    "Would you like to continue?"
   );
 
   if (confirmation) {
+
     alert(
-      "ORDER SUCCESSFULLY PLACED!\n\n" +
-      "Thank you for choosing YONEX CUSTOM STUDIO!"
+      "DEMO ORDER CONFIRMED!\n\n" +
+      "Thank you for choosing YONEX CUSTOM STUDIO.\n\n" +
+      "Your design looks great!"
     );
+
   }
+
 }
+
+// Initial preview
+previewShoeName();
+changeColor("White");
+
